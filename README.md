@@ -223,23 +223,14 @@ REACT_APP_API_URL=http://127.0.0.1:8000/api
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ## 👥 **Team**
+- **Shahed Kamal** 
+- **Ezzeldin Mostafa** 
+- **Mahmoud Essam**  
+- **Mohamed Hany**
+- **Nagham Refaat** 
+- **Omar Othman** 
+- **Reham** 
 
-- **Ezzeldin Mostafa** - Full-stack Developer
-- **Mahmoud Essam** - Backend Developer  
-- **Mohamed Hany** - Frontend Developer
-- **Nagham Refaat** - UI/UX Designer
-- **Omar Othman** - Frontend Developer
-- **Reham** - Database Designer
-- **Shahed Kamel** - Quality Assurance
 
-## 📞 **Support**
-
-For support, email ezzeldinmostafa@example.com or create an issue on GitHub.
-
-## 🌟 **Show Your Support**
-
-Give a ⭐️ if this project helped you!
-
----
 
 **Built with ❤️ by the FitZone Team** 
